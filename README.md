@@ -1,10 +1,18 @@
-# MP031 — Ration Shop Distribution (Lucknow)
+# G071 — MP031 Ration Shop Distribution (Lucknow)
 
-Group ID: G071
-Problem ID: MP031
+SCSE3040 MLOps mini project.
 
-We predict how many kilograms of grain a ration shop in Lucknow
-will distribute in a day so the supplies office can plan stock deliveries.
+- Group ID: G071
+- Problem ID: MP031
+
+## Members
+
+- S24CSEU0582 — Tanvi Singla
+- S24CSEU0080 — Timonne Choudhury
+- S24CSEU2422 — Aditi Bhutani
+
+The project predicts daily grain distribution in kilograms for ration shops
+in Lucknow to support stock-delivery planning.
 
 ## Official group roster
 

@@ -1,37 +1,53 @@
+group_id: G071
+problem_id: MP031
 data_issues:
-  duplicate_rows:
-    present: true
-    count: 55
-
   leaking_column:
     present: false
     column: null
-
-  spelling_variants:
-    present: false
-    column: null
-    true_levels: null
-
   unit_mixup:
     present: true
     column: stock_kg_morning
     group_value: Block North
     factor: 1000
-
-  target_typos:
-    present: false
-    count: null
-
   sentinel_value:
     present: true
     column: cards_attached
     value: -999
     count: 65
-
+  duplicate_rows:
+    present: true
+    count: 55
   stuck_sensor:
     present: true
     column: biometric_failures
-    start_date: 2026-03-30
-    end_date: 2026-04-17
-    repeated reading: `64`
-    affected rows: `119`
+    start_date: '2026-03-30'
+    end_date: '2026-04-17'
+  target_typos:
+    present: false
+    count: null
+  spelling_variants:
+    present: false
+    column: null
+    true_levels: null
+tracking:
+  experiment_name: MP031_Ration_Distribution_Final
+  best_run_id: 6c46729e06d7449cb98f91fdc03f48af
+  registered_model_name: MP031_Ration_Model_Final
+  champion_version: 2
+monitoring:
+  psi:
+    cards_attached: 0.03166923491848621
+    working_hours: 4.265352811563693
+    biometric_failures: 0.09608171407571607
+    temp_c: 0.04295688640043782
+    stock_kg_morning: 0.511108539900687
+    days_to_month_end: 0.019607978056354454
+  most_drifted_feature: working_hours
+  mae_by_group:
+    Block North: 275.0179705882354
+    Block South: 755.0435324074075
+    Block East: 295.0920700934582
+  worst_served_group: Block South
+  mae_v1_on_check: 469.1360722222225
+  mae_v2_on_check: 177.28560555555572
+  decision: promote

@@ -1,0 +1,15 @@
+
+data:
+  train: data/raw/train.csv
+  later: data/raw/later.csv
+  holdout: data/raw/holdout_features.csv
+
+model:
+  target: grain_kg
+  random_state: 42
+  test_size: 0.2
+
+mlflow:
+  experiment_name: MP031_Ration_Distribution_Final
+  tracking_uri: sqlite:///mlflow.db
+  registered_model_name: MP031_Ration_Model_Final

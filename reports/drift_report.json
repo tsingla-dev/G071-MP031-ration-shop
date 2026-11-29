@@ -1,0 +1,22 @@
+{
+  "psi": {
+    "cards_attached": 0.03166923491848621,
+    "working_hours": 4.265352811563693,
+    "biometric_failures": 0.09608171407571607,
+    "temp_c": 0.04295688640043782,
+    "stock_kg_morning": 0.511108539900687,
+    "days_to_month_end": 0.019607978056354454
+  },
+  "most_drifted_feature": "working_hours",
+  "mae_by_group": {
+    "Block East": 295.0920700934582,
+    "Block North": 275.0179705882354,
+    "Block South": 755.0435324074075
+  },
+  "worst_served_group": "Block South",
+  "mae_v1_on_check": 469.1360722222225,
+  "mae_v2_on_check": 177.28560555555572,
+  "improvement_fraction": 0.6221019528176928,
+  "decision": "promote",
+  "champion_version": 2
+}

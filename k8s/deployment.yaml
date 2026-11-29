@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mp031-api
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app: mp031-api
+  template:
+    metadata:
+      labels:
+        app: mp031-api
+    spec:
+      containers:
+        - name: mp031-api
+          image: mp031-api:1.0
+          ports:
+            - name: http
+              containerPort: 8000
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 20
+            periodSeconds: 20
